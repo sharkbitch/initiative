@@ -1,0 +1,47 @@
+# === 操作系统生成的文件 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# === 编辑器 / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# === 构建输出 ===
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# === 压缩包 ===
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# === 环境变量 / 密钥 ===
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
